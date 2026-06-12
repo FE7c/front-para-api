@@ -1,0 +1,58 @@
+body {
+  background: #f4f4f4;
+}
+
+.container {
+  padding: 40px;
+  font-family: Arial;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.formulario input {
+  padding: 10px;
+}
+
+.formulario button {
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.formulario button:last-child {
+  background: #6c757d;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+table td button {
+  padding: 6px 14px;
+  border: none;
+  cursor: pointer;
+  margin-right: 6px;
+  color: white;
+}
+
+table td button:first-child {
+  background: #ffc107;
+}
+
+table td button:last-child {
+  background: #dc3545;
+}
